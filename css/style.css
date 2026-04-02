@@ -1,0 +1,21 @@
+body{
+    overflow-x: hidden;
+}
+.rcb img{
+    margin-left: 200px;
+}
+.csk{
+    transform: translateY(-150px);
+}
+.rr{
+    background-color: #121112;
+}
+.srh ul li{
+margin: 30px auto;
+}
+.srh ul li{
+    color: white;
+}
+.mi{
+    transition: 0.5s ease;
+}
